@@ -19,3 +19,5 @@
   - transcript
 
 Partialdate is only present on a few records.
+
+Heldby and Institution mean the same.
